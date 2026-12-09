@@ -1,6 +1,6 @@
 # Copy and Paste GREP Styles
 
-Version 1.0.1
+Version 1.0.2
 
 Copy selected GREP styles from one paragraph style to multiple paragraph styles in the current InDesign document.
 
@@ -20,7 +20,7 @@ Copy selected GREP styles from one paragraph style to multiple paragraph styles 
 1. On the release page, expand **Assets** and download **copy-paste-grep-styles.zip**.
 2. Unzip the download. In InDesign, open **Window → Utilities → Scripts**.
 3. Right-click **User** and choose **Reveal in Finder** or **Reveal in Explorer**.
-4. Put `Copy-Paste GREP Styles_v1.0.1.jsxbin` in the Scripts Panel folder.
+4. Put `Copy-Paste GREP Styles_v1.0.2.jsxbin` in the Scripts Panel folder.
 
 ## How to use it
 
