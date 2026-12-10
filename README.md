@@ -1,6 +1,6 @@
 # Copy and Paste GREP Styles
 
-Version 1.1.4
+Version 1.1.5
 
 Copy selected GREP rules to multiple paragraph styles within one InDesign document or between open documents.
 
@@ -8,7 +8,7 @@ Copy selected GREP rules to multiple paragraph styles within one InDesign docume
 
 ## Readable source
 
-[View the script source](https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/blob/main/Copy-Paste%20GREP%20Styles_v1.1.4.jsx). This release includes the readable `.jsx` file. You can study, modify, and share it under the [MIT License](LICENSE).
+[View the script source](https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/blob/main/Copy-Paste%20GREP%20Styles_v1.1.5.jsx). This release includes the readable `.jsx` file. You can study, modify, and share it under the [MIT License](LICENSE).
 
 ## What it does
 
@@ -24,7 +24,7 @@ Copy selected GREP rules to multiple paragraph styles within one InDesign docume
 1. On the release page, expand **Assets** and download **copy-paste-grep-styles.zip**.
 2. Unzip the download. In InDesign, open **Window → Utilities → Scripts**.
 3. Right-click **User** and choose **Reveal in Finder** or **Reveal in Explorer**.
-4. Put `Copy-Paste GREP Styles_v1.1.4.jsx` in the Scripts Panel folder.
+4. Put `Copy-Paste GREP Styles_v1.1.5.jsx` in the Scripts Panel folder.
 
 ## How to use it
 
@@ -43,7 +43,7 @@ Cross-document copying reuses existing destination character styles with the sam
 
 ## Validation
 
-Source syntax and release packaging were checked. Version 1.1.4 has not been run in InDesign as part of this release update; native dialog appearance and copying behavior remain unverified here.
+Source syntax and release packaging were checked. Version 1.1.5 has not been run in InDesign as part of this release update; native dialog appearance and copying behavior remain unverified here.
 
 ## License
 

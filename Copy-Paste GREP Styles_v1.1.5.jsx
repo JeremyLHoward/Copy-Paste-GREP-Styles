@@ -2,7 +2,7 @@
 
 /* =======================================================================================================
     Copy and Paste GREP Styles
-    Version: 1.1.4
+    Version: 1.1.5
 
     Author:   Jeremy Howard
     Website:  https://jeremylhoward.github.io/
@@ -53,7 +53,7 @@
 
     //-- Adjust the initial dialog size, minimum size, and section spacing here
     var SCRIPT_TITLE            = 'Copy and Paste GREP Styles';
-    var SCRIPT_VERSION          = '1.1.4';
+    var SCRIPT_VERSION          = '1.1.5';
     var BRANDING_BYLINE         = 'by Jeremy Howard';
     var BRANDING_WEBSITE        = 'jeremylhoward.github.io';
     var DIALOG_SIZE             = [980, 740];
@@ -286,7 +286,7 @@
 
         for (var d = 0; d < documents.length; d++) {
             var documentLabel = documents[d].name + (d === 0 ? ' (active at launch)' : '');
-            try { documentLabel += ' — ' + documents[d].fullName.parent.fsName; } catch (_) {}
+            try { documentLabel += ' - ' + documents[d].fullName.parent.fsName; } catch (_) {}
             sourceDocument.add('item', documentLabel);
             targetDocument.add('item', documentLabel);
         }
